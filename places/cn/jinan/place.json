@@ -1,0 +1,205 @@
+{
+  "id": "cn/jinan",
+  "name": "Jinan",
+  "region": "Shandong",
+  "country": "China",
+  "names": {
+    "zh": {
+      "name": "济南市",
+      "region": "山东省"
+    },
+    "es": {
+      "name": "Jinan",
+      "region": "Shandong"
+    },
+    "fr": {
+      "name": "Jinan",
+      "region": "Shandong"
+    },
+    "ja": {
+      "name": "済南市",
+      "region": "山東省"
+    },
+    "de": {
+      "name": "Jinan",
+      "region": "Shandong"
+    },
+    "ko": {
+      "name": "지난시",
+      "region": "산둥성"
+    },
+    "hi": {
+      "name": "जिनान",
+      "region": "शानदोंग"
+    },
+    "ru": {
+      "name": "Цзинань",
+      "region": "Шаньдун"
+    },
+    "he": {
+      "name": "ג'ינאן",
+      "region": "שאנדונג"
+    },
+    "fi": {
+      "name": "Jinan",
+      "region": "Shandong"
+    },
+    "vi": {
+      "name": "Tể Nam",
+      "region": "Sơn Đông"
+    }
+  },
+  "kind": "city",
+  "center": [
+    36.664,
+    117.049
+  ],
+  "reach": 6000,
+  "population": 9202432,
+  "populationSource": "https://www.openstreetmap.org/relation/3486449",
+  "qualifies": "Jinan has about 9,202,432 people.",
+  "osm": "relation/3486449",
+  "wikidata": "Q170247",
+  "style": "jinan",
+  "maintainers": [
+    "tongtongflyaway"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 12385,
+    "drawn": 12385,
+    "recorded": 119,
+    "floors": 479,
+    "guessed": 11787,
+    "sections": 42,
+    "bridges": 815,
+    "trees": 60110,
+    "mappedTrees": 110,
+    "canopy": 622589
+  },
+  "relief": 317,
+  "built": "2027-01-02",
+  "added": "2027-01-02",
+  "view": {
+    "at": [
+      36.6748,
+      117.0252
+    ],
+    "facing": 235,
+    "distance": 480,
+    "rise": 0.15
+  },
+  "landmarks": [
+    {
+      "id": "w571712196",
+      "name": "Baotu Spring",
+      "wikidata": "Q4857485",
+      "names": {
+        "zh": "趵突泉",
+        "fr": "Source de Baotu",
+        "ja": "趵突泉",
+        "de": "Baotu-Quelle"
+      }
+    },
+    {
+      "id": "w578321008",
+      "name": "Chaoran Tower",
+      "names": {
+        "zh": "超然楼",
+        "ja": "超然楼"
+      }
+    },
+    {
+      "id": "w602922247",
+      "name": "Thousand Buddha Mountain",
+      "wikidata": "Q2208134",
+      "names": {
+        "zh": "千佛山",
+        "ja": "千仏山",
+        "ru": "Гора тысячи Будд",
+        "he": "הר אלף הבודהות"
+      }
+    },
+    {
+      "id": "w353814258",
+      "name": "Sacred Heart Cathedral",
+      "wikidata": "Q2615258",
+      "names": {
+        "zh": "洪家楼教堂",
+        "es": "Catedral del Sagrado Corazón",
+        "fr": "Cathédrale du Sacré-Cœur de Jinan",
+        "pl": "Katedra Najświętszego Serca Jezusa w Jinan",
+        "ru": "Собор Святейшего Сердца Иисуса",
+        "id": "Katedral Jinan"
+      }
+    },
+    {
+      "id": "w966599240",
+      "name": "Shandong IFC",
+      "wikidata": "Q97943004",
+      "names": {
+        "zh": "山东国际金融中心",
+        "es": "Shandong IFC",
+        "fr": "Greenland Shandong International Financial Center",
+        "de": "Shandong International Financial Center",
+        "ko": "산둥 IFC",
+        "ru": "Международный финансовый центр Гринлэнд Шаньдун"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "OpenGeoHub, GEDTM30 v1.2, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://zenodo.org/records/18887460",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Contains modified Copernicus Sentinel data 2026; ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Where the ground is green and trees stand, and where there is farmland"
+    },
+    {
+      "name": "World Bank Climate Change Knowledge Portal, ERA5 0.25 degree (contains modified Copernicus Climate Change Service information)",
+      "license": "CC BY 4.0",
+      "url": "https://datacatalog.worldbank.org/search/dataset/0065626/climate-change-knowledge-portal-observed-climate-data-era5-0-25-degree",
+      "used": "Average rain and warmth, for how wild grass looks"
+    },
+    {
+      "name": "tongtongflyaway",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/jinan.mjs",
+      "used": "Shapes of Chaoran Tower, Sacred Heart Cathedral, Jiefang Pavilion, Shandong International Financial Center and eleven old halls"
+    }
+  ],
+  "walk": {
+    "at": [
+      36.67535,
+      117.0267
+    ],
+    "facing": 228,
+    "rise": -0.15
+  },
+  "private": [
+    "w578320937",
+    "w602653366",
+    "w603914788",
+    "w647096705",
+    "w647096706",
+    "w655026930",
+    "w837619643"
+  ]
+}

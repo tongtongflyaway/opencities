@@ -1,0 +1,32 @@
+{
+  "about": "Gray brick and limestone around the springs, buff and pale tiled apartment blocks, and blue-gray glass in the new business district, below dry limestone hills.",
+  "walls": [
+    "#d3cabb",
+    "#c4bdb0",
+    "#ddd6c8",
+    "#b9b3a8",
+    "#cdb79c",
+    "#b98f78",
+    "#b4b8b6",
+    "#e0dacf",
+    "#a5a29b",
+    "#c9b3a0"
+  ],
+  "roofs": [
+    "#a5a29a",
+    "#8f8c86",
+    "#b3ada2",
+    "#8a8f92"
+  ],
+  "ground": "#a9a294",
+  "road": "#5e6063",
+  "green": "#5c7b43",
+  "tiles": [
+    "#5f6162",
+    "#74716c",
+    "#8c5a48"
+  ],
+  "wild": "#5f7748",
+  "rock": "#a89f90",
+  "glass": 0.45
+}
